@@ -1,4 +1,5 @@
 set number
+set relativenumber
 set noerrorbells
 
 filetype plugin indent on
